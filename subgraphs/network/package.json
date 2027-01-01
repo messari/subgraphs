@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@graphprotocol/graph-ts": "0.29.3",
-    "@graphprotocol/graph-cli": "0.42.4"
+    "@graphprotocol/graph-cli": "0.98.1"
   },
   "devDependencies": {
     "prettier": "^2.6.0"
